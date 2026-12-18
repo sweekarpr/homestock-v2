@@ -9,7 +9,7 @@ export type InventoryItem = {
 
 };
 
-export type CreateInventroyItem = Omit<
+export type CreateInventoryItem = Omit<
     InventoryItem,
     'id' | 'createdAt' | 'updatedAt'
 >;

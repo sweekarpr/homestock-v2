@@ -36,15 +36,15 @@ export default function DashboardScreen({ navigation }: DashboardScreenProps) {
             </View>
           )}
         />
-        <Button 
-            title="Add Item" 
-            onPress={() => navigation.navigate('AddItem')} 
+        <Button
+            title="Add Item"
+            onPress={() => navigation.navigate('AddItem')}
         />
 
-        <Button 
-            title="Go Back" 
-            variant="secondary" 
-            onPress={() => navigation.goBack()} 
+        <Button
+            title="Go Back"
+            variant="secondary"
+            onPress={() => navigation.goBack()}
         />
 
       </View>
@@ -55,74 +55,74 @@ export default function DashboardScreen({ navigation }: DashboardScreenProps) {
 const styles = StyleSheet.create({
 
   screen: {
-    flex: 1, 
-    backgroundColor: colors.background 
+    flex: 1,
+    backgroundColor: colors.background
   },
 
   container: {
-     flex: 1, 
-     alignItems: 'center', 
-     padding: 24, 
-     width: '100%', 
-     maxWidth: 520, 
-     alignSelf: 'center' 
+     flex: 1,
+     alignItems: 'center',
+     padding: 24,
+     width: '100%',
+     maxWidth: 520,
+     alignSelf: 'center'
   },
 
-  title: { 
-    fontSize: 28, 
-    fontWeight: 'bold', 
-    color: colors.text 
+  title: {
+    fontSize: 28,
+    fontWeight: 'bold',
+    color: colors.text
   },
 
-  greeting: { 
-    fontSize: 18, 
-    color: colors.text, 
-    marginTop: 6 
+  greeting: {
+    fontSize: 18,
+    color: colors.text,
+    marginTop: 6
   },
 
   list: {
-     width: '100%', 
-     flex: 1, 
-     marginVertical: 20 
+     width: '100%',
+     flex: 1,
+     marginVertical: 20
   },
 
-  empty: { 
-    color: colors.text, 
-    textAlign: 'center', 
-    marginTop: 32, 
-    fontSize: 16 
+  empty: {
+    color: colors.text,
+    textAlign: 'center',
+    marginTop: 32,
+    fontSize: 16
   },
 
-  row: { 
-    flexDirection: 'row', 
-    alignItems: 'center', 
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
     backgroundColor: colors.white,
-    padding: 16, 
-    borderRadius: 12, 
-    marginBottom: 10, 
-    gap: 12 
+    padding: 16,
+    borderRadius: 12,
+    marginBottom: 10,
+    gap: 12
   },
 
-  details: { 
-    flex: 1 
+  details: {
+    flex: 1
   },
 
-  name: { 
-    fontSize: 17, 
-    fontWeight: '600', 
-    color: colors.text 
+  name: {
+    fontSize: 17,
+    fontWeight: '600',
+    color: colors.text
   },
 
-  location: { 
-    marginTop: 4, 
-    color: colors.textSecondary 
+  location: {
+    marginTop: 4,
+    color: colors.textSecondary
   },
 
-  quantity: { 
-    maxWidth: '42%', 
+  quantity: {
+    maxWidth: '42%',
     fontWeight: '700',
-    color: colors.primary 
+    color: colors.primary
   },
-  
+
 });
 
