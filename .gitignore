@@ -1,0 +1,34 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Java and Gradle
+.gradle/
+build/
+out/
+*.class
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local AI tool settings
+.claude/
+.codex/
+
+# Logs
+*.log
