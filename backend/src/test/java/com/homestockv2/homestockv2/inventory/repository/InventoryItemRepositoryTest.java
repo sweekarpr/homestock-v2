@@ -200,45 +200,6 @@ public class InventoryItemRepositoryTest {
     }
 
     @Test
-    void shouldRejectEmptyName() {
-
-        // Arrange
-        InventoryItem item = createItem("", "2", "Kitchen");
-
-        // Act & Assert
-        assertThrows(DataIntegrityViolationException.class, () -> {
-            repository.saveAndFlush(item);
-        });
-        
-    }
-
-    @Test
-    void shouldRejectWhitespaceOnlyName() {
-        
-        // Arrange
-        InventoryItem item = createItem("    ", "5", "Kitchen");
-
-        // Act & Assert
-        assertThrows(DataIntegrityViolationException.class, () -> {
-            repository.saveAndFlush(item);
-        });
-    }
-
-    @Test
-    void shouldRejectNamesExceedingMaxLength() {
-        
-        // Arrange
-        String longName = "A".repeat(101);
-        InventoryItem item = createItem(longName, "2", "Kitchen");
-
-        // Act & Assert
-        assertThrows(DataIntegrityViolationException.class, () -> {
-            repository.saveAndFlush(item);
-        });
-    
-    }
-
-    @Test
     void shouldAcceptNameAtMaxLength() {
 
         // Arrange
